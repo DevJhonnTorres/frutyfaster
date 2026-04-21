@@ -25,11 +25,11 @@ const html = `<!doctype html>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>FrutyStory</title>
-  ${cssFile ? `<link rel="stylesheet" href="/assets/${cssFile}?v=${buildTag}">` : ''}
+  ${cssFile ? `<link rel="stylesheet" href="assets/${cssFile}?v=${buildTag}">` : ''}
 </head>
 <body>
   <div id="root"></div>
-  ${jsFile ? `<script type="module" src="/assets/${jsFile}?v=${buildTag}"></script>` : ''}
+  ${jsFile ? `<script type="module" src="assets/${jsFile}?v=${buildTag}"></script>` : ''}
 </body>
 </html>`;
 
