@@ -8,8 +8,7 @@
   },
   "scripts": {
     "dev": "vite dev",
-    "build": "vite build && node scripts/generateStaticIndex.cjs && cp -R dist/client/* dist/ || true",
-    "vercel-build": "npm run build",
+"build": "vite build && node scripts/generateStaticIndex.cjs && cp -R dist/client/* dist/",
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "lint": "eslint .",
