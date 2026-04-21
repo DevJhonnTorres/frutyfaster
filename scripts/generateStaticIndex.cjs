@@ -11,7 +11,7 @@ if (!fs.existsSync(assetsDir)) {
 }
 
 const files = fs.readdirSync(assetsDir);
-const jsFile = files.find((f) => f.startsWith('index-') && f.endsWith('.js')) || files.find((f) => f.endsWith('.js'));
+const jsFile = files.filter((f) => f.startsWith('index-') && f.endsWith('.js')).sort().at(-1) || files.find((f) => f.endsWith('.js'));
 const cssFile = files.find((f) => f.endsWith('.css'));
 
 if (!jsFile) {
